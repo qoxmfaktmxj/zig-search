@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>zig_search_cli Progress View</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="hero">
+        <div class="eyebrow">README Screenshot • Progress Mode</div>
+        <h1>큰 디렉터리를 검색할 때는 진행 상태를 별도 라인으로 보여줘서 현재 위치를 잃지 않습니다.</h1>
+        <p>
+          `--progress` 옵션을 켠 상태를 설명하기 위한 프리뷰 화면입니다. 스캔 중인 파일, 누적 매치 수,
+          그리고 결과 출력으로 넘어가는 흐름을 README에서 바로 이해할 수 있도록 구성했습니다.
+        </p>
+      </section>
+
+      <section class="terminal">
+        <div class="terminal-bar">
+          <div class="terminal-dots"><span></span><span></span><span></span></div>
+          <div class="terminal-title">zig_search_cli / progress view</div>
+        </div>
+        <div class="terminal-body">
+          <div class="line"><span class="cyan">zig_search_cli</span><span class="text">  </span><span class="muted">root</span><span class="text"> C:\workspace\docs  </span><span class="muted">keyword</span><span class="text"> </span><span class="yellow">search</span></div>
+          <div class="line muted">------------------------------------------------------------------------</div>
+
+          <div class="gap"></div>
+          <div class="line"><span class="muted">progress </span><span class="text">scanned 128 files | matches 34 | guides\deep\search-notes.md</span></div>
+
+          <div class="gap"></div>
+          <div class="line"><span class="blue">FILE </span><span class="cyan">guides\deep\search-notes.md</span></div>
+          <div class="line"><span class="muted">      8 | </span><span class="text">The recursive </span><span class="yellow">search</span><span class="text"> mode keeps the terminal readable.</span></div>
+          <div class="line"><span class="muted">      9 | </span><span class="text">Use </span><span class="yellow">search</span><span class="text"> + progress when scanning large directories.</span></div>
+
+          <div class="gap"></div>
+          <div class="line"><span class="muted">progress </span><span class="text">scanned 512 files | matches 204 | src\services\indexer.ts</span></div>
+
+          <div class="gap"></div>
+          <div class="line"><span class="green">DONE</span><span class="text">  512 files scanned | 91 matching files | 204 matching lines | 38.62 ms</span></div>
+        </div>
+      </section>
+
+      <section class="summary">
+        <article class="summary-card">
+          <strong>검색 중 현재 위치 표시</strong>
+          <span>사용자는 지금 어느 파일을 스캔 중인지와 지금까지 몇 건이 매치됐는지 바로 확인할 수 있습니다.</span>
+        </article>
+        <article class="summary-card">
+          <strong>결과 출력과 자연스럽게 연결</strong>
+          <span>진행 라인을 정리한 뒤 실제 매치 결과를 출력하는 흐름을 README 이미지에서도 명확하게 보여줍니다.</span>
+        </article>
+        <article class="summary-card">
+          <strong>대형 디렉터리에 유용</strong>
+          <span>수백 개 이상의 파일을 스캔할 때 도구가 멈춘 것이 아니라 계속 동작 중임을 바로 알 수 있습니다.</span>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>
