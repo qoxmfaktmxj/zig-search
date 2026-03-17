@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>zig_search_cli Search Result</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="hero">
+        <div class="eyebrow">README Screenshot • Search Result</div>
+        <h1>검색 결과를 파일 단위로 묶고, 줄 번호와 키워드를 바로 읽히게 보여줍니다.</h1>
+        <p>
+          실제 `zig build run -- examples/demo_workspace search` 실행 결과를 바탕으로 정리한 화면입니다.
+          파일 헤더, 줄 번호, 키워드 하이라이트, 요약 통계를 한 화면에서 확인할 수 있게 구성했습니다.
+        </p>
+      </section>
+
+      <section class="terminal">
+        <div class="terminal-bar">
+          <div class="terminal-dots"><span></span><span></span><span></span></div>
+          <div class="terminal-title">zig_search_cli / result view</div>
+        </div>
+        <div class="terminal-body">
+          <div class="line"><span class="cyan">zig_search_cli</span><span class="text">  </span><span class="muted">root</span><span class="text"> examples\demo_workspace  </span><span class="muted">keyword</span><span class="text"> </span><span class="yellow">search</span></div>
+          <div class="line muted">------------------------------------------------------------------------</div>
+
+          <div class="gap"></div>
+          <div class="line"><span class="blue">FILE </span><span class="cyan">docs\notes.md</span></div>
+          <div class="line"><span class="muted">      3 | </span><span class="text">The </span><span class="yellow">search</span><span class="text"> command should highlight every </span><span class="yellow">search</span><span class="text"> hit.</span></div>
+          <div class="line"><span class="muted">      4 | </span><span class="text">Keep the </span><span class="yellow">search</span><span class="text"> output clean and easy to scan.</span></div>
+          <div class="line"><span class="muted">      5 | </span><span class="text">This note exists so the demo </span><span class="yellow">search</span><span class="text"> has nested content.</span></div>
+
+          <div class="gap"></div>
+          <div class="line"><span class="blue">FILE </span><span class="cyan">logs\app.log</span></div>
+          <div class="line"><span class="muted">      1 | </span><span class="text">[INFO] Starting </span><span class="yellow">search</span><span class="text"> worker</span></div>
+          <div class="line"><span class="muted">      2 | </span><span class="yellow">search</span><span class="text"> index warmed in 4ms</span></div>
+          <div class="line"><span class="muted">      3 | </span><span class="text">Rendering </span><span class="yellow">search</span><span class="text"> result preview</span></div>
+          <div class="line"><span class="muted">      4 | </span><span class="yellow">search</span><span class="text"> completed successfully</span></div>
+
+          <div class="gap"></div>
+          <div class="line"><span class="blue">FILE </span><span class="cyan">src\main.txt</span></div>
+          <div class="line"><span class="muted">      2 | </span><span class="text">// This sample makes the </span><span class="yellow">search</span><span class="text"> output easier to showcase.</span></div>
+          <div class="line"><span class="muted">      3 | </span><span class="text">const mode = "</span><span class="yellow">search</span><span class="text">";</span></div>
+          <div class="line"><span class="muted">      4 | </span><span class="text">print("</span><span class="yellow">search</span><span class="text"> pipeline ready");</span></div>
+
+          <div class="gap"></div>
+          <div class="line"><span class="green">DONE</span><span class="text">  3 files scanned | 3 matching files | 10 matching lines | 5.25 ms</span></div>
+        </div>
+      </section>
+
+      <section class="summary">
+        <article class="summary-card">
+          <strong>파일 헤더 중심 구성</strong>
+          <span>결과를 파일 단위로 먼저 묶어서, 어떤 파일에 어떤 매치가 있는지 빠르게 파악할 수 있습니다.</span>
+        </article>
+        <article class="summary-card">
+          <strong>줄 번호와 하이라이트</strong>
+          <span>읽기 흐름을 끊지 않도록 줄 번호는 약하게, 키워드는 강하게 표시해 시선이 바로 이동합니다.</span>
+        </article>
+        <article class="summary-card">
+          <strong>마지막 요약</strong>
+          <span>스캔 파일 수, 매칭 파일 수, 매칭 줄 수, 실행 시간까지 마지막 한 줄에서 확인할 수 있습니다.</span>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>
