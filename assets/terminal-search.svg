@@ -1,0 +1,85 @@
+<svg width="1200" height="760" viewBox="0 0 1200 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="760" rx="28" fill="#020617"/>
+  <rect x="36" y="32" width="1128" height="696" rx="24" fill="#0F172A" stroke="#1E293B" stroke-width="2"/>
+  <rect x="36" y="32" width="1128" height="56" rx="24" fill="#111827"/>
+  <circle cx="74" cy="60" r="8" fill="#FB7185"/>
+  <circle cx="102" cy="60" r="8" fill="#FBBF24"/>
+  <circle cx="130" cy="60" r="8" fill="#4ADE80"/>
+  <text x="564" y="66" fill="#94A3B8" font-family="'JetBrains Mono', 'Cascadia Mono', monospace" font-size="18" text-anchor="middle">zig_search_cli demo</text>
+
+  <g font-family="'JetBrains Mono', 'Cascadia Mono', monospace" font-size="22">
+    <text x="72" y="128">
+      <tspan fill="#67E8F9">zig_search_cli</tspan>
+      <tspan fill="#E2E8F0">  </tspan>
+      <tspan fill="#94A3B8">root</tspan>
+      <tspan fill="#E2E8F0"> examples\demo_workspace  </tspan>
+      <tspan fill="#94A3B8">keyword</tspan>
+      <tspan fill="#E2E8F0"> </tspan>
+      <tspan fill="#FACC15">search</tspan>
+    </text>
+    <text x="72" y="166" fill="#64748B">------------------------------------------------------------------------</text>
+
+    <text x="72" y="214">
+      <tspan fill="#60A5FA">FILE </tspan>
+      <tspan fill="#67E8F9">docs\notes.md</tspan>
+    </text>
+    <text x="72" y="252">
+      <tspan fill="#94A3B8">      3 | </tspan>
+      <tspan fill="#E2E8F0">The </tspan>
+      <tspan fill="#FACC15">search</tspan>
+      <tspan fill="#E2E8F0"> command should highlight every </tspan>
+      <tspan fill="#FACC15">search</tspan>
+      <tspan fill="#E2E8F0"> hit.</tspan>
+    </text>
+    <text x="72" y="290">
+      <tspan fill="#94A3B8">      4 | </tspan>
+      <tspan fill="#E2E8F0">Keep the </tspan>
+      <tspan fill="#FACC15">search</tspan>
+      <tspan fill="#E2E8F0"> output clean and easy to scan.</tspan>
+    </text>
+    <text x="72" y="328">
+      <tspan fill="#94A3B8">      5 | </tspan>
+      <tspan fill="#E2E8F0">This note exists so the demo </tspan>
+      <tspan fill="#FACC15">search</tspan>
+      <tspan fill="#E2E8F0"> has nested content.</tspan>
+    </text>
+
+    <text x="72" y="388">
+      <tspan fill="#60A5FA">FILE </tspan>
+      <tspan fill="#67E8F9">logs\app.log</tspan>
+    </text>
+    <text x="72" y="426">
+      <tspan fill="#94A3B8">      2 | </tspan>
+      <tspan fill="#FACC15">search</tspan>
+      <tspan fill="#E2E8F0"> index warmed in 4ms</tspan>
+    </text>
+    <text x="72" y="464">
+      <tspan fill="#94A3B8">      3 | </tspan>
+      <tspan fill="#E2E8F0">Rendering </tspan>
+      <tspan fill="#FACC15">search</tspan>
+      <tspan fill="#E2E8F0"> result preview</tspan>
+    </text>
+
+    <text x="72" y="524">
+      <tspan fill="#60A5FA">FILE </tspan>
+      <tspan fill="#67E8F9">src\main.txt</tspan>
+    </text>
+    <text x="72" y="562">
+      <tspan fill="#94A3B8">      3 | </tspan>
+      <tspan fill="#E2E8F0">const mode = "</tspan>
+      <tspan fill="#FACC15">search</tspan>
+      <tspan fill="#E2E8F0">";</tspan>
+    </text>
+    <text x="72" y="600">
+      <tspan fill="#94A3B8">      4 | </tspan>
+      <tspan fill="#E2E8F0">print("</tspan>
+      <tspan fill="#FACC15">search</tspan>
+      <tspan fill="#E2E8F0"> pipeline ready");</tspan>
+    </text>
+
+    <text x="72" y="676">
+      <tspan fill="#4ADE80">DONE</tspan>
+      <tspan fill="#E2E8F0">  3 files scanned | 3 matching files | 10 matching lines | 5.25 ms</tspan>
+    </text>
+  </g>
+</svg>

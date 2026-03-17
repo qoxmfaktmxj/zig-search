@@ -1,0 +1,5 @@
+fn main() {
+    // This sample makes the search output easier to showcase.
+    const mode = "search";
+    print("search pipeline ready");
+}

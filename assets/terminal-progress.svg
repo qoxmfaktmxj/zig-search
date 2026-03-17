@@ -1,0 +1,49 @@
+<svg width="1200" height="540" viewBox="0 0 1200 540" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="540" rx="28" fill="#020617"/>
+  <rect x="36" y="32" width="1128" height="476" rx="24" fill="#0F172A" stroke="#1E293B" stroke-width="2"/>
+  <rect x="36" y="32" width="1128" height="56" rx="24" fill="#111827"/>
+  <circle cx="74" cy="60" r="8" fill="#FB7185"/>
+  <circle cx="102" cy="60" r="8" fill="#FBBF24"/>
+  <circle cx="130" cy="60" r="8" fill="#4ADE80"/>
+  <text x="564" y="66" fill="#94A3B8" font-family="'JetBrains Mono', 'Cascadia Mono', monospace" font-size="18" text-anchor="middle">zig_search_cli progress mode</text>
+
+  <g font-family="'JetBrains Mono', 'Cascadia Mono', monospace" font-size="22">
+    <text x="72" y="128">
+      <tspan fill="#67E8F9">zig_search_cli</tspan>
+      <tspan fill="#E2E8F0">  </tspan>
+      <tspan fill="#94A3B8">root</tspan>
+      <tspan fill="#E2E8F0"> C:\workspace\docs  </tspan>
+      <tspan fill="#94A3B8">keyword</tspan>
+      <tspan fill="#E2E8F0"> </tspan>
+      <tspan fill="#FACC15">search</tspan>
+    </text>
+    <text x="72" y="166" fill="#64748B">------------------------------------------------------------------------</text>
+
+    <text x="72" y="214">
+      <tspan fill="#94A3B8">progress </tspan>
+      <tspan fill="#E2E8F0">scanned 128 files | matches 34 | guides\deep\search-notes.md</tspan>
+    </text>
+
+    <text x="72" y="286">
+      <tspan fill="#60A5FA">FILE </tspan>
+      <tspan fill="#67E8F9">guides\deep\search-notes.md</tspan>
+    </text>
+    <text x="72" y="324">
+      <tspan fill="#94A3B8">      8 | </tspan>
+      <tspan fill="#E2E8F0">The recursive </tspan>
+      <tspan fill="#FACC15">search</tspan>
+      <tspan fill="#E2E8F0"> mode keeps the terminal readable.</tspan>
+    </text>
+    <text x="72" y="362">
+      <tspan fill="#94A3B8">      9 | </tspan>
+      <tspan fill="#E2E8F0">Use </tspan>
+      <tspan fill="#FACC15">search</tspan>
+      <tspan fill="#E2E8F0"> + progress when scanning large directories.</tspan>
+    </text>
+
+    <text x="72" y="438">
+      <tspan fill="#4ADE80">DONE</tspan>
+      <tspan fill="#E2E8F0">  512 files scanned | 91 matching files | 204 matching lines | 38.62 ms</tspan>
+    </text>
+  </g>
+</svg>
